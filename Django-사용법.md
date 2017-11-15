@@ -73,19 +73,43 @@ view의 기능은 크게 두가지로 나뉨.
 
 ### 3.1.1 data01 에서의 views
 > *  .data01.urls
+>     
+>     참고 자료 : [django shortcut functions - render()](https://docs.djangoproject.com/ko/1.11/topics/http/shortcuts/#render)
 >     ```python
+>     # HttpResponse 객체를 반환하는 render 함수를 import
 >     from django.shortcuts import render
+>     # data01 import
 >     from data01.models import PosterData
+>     
+>     #test.html 출력용 샘플 함수
 >     def test(request):
 >         return render(request,'data01/test.html',{})
 > 
+>     # posterdata 로부터 title을 출력함
 >     def test_title(request):
+>         # Poster_list : python 변수, PosterData.object의 exclude 메소드를 통해 title이 ''(공백)인 객체를 제외하고 불러옴
 >         Poster_list=PosterData.objects.exclude(title__exact='')
+>         # render 함수호출, test_title.html 출력.
+>         # test_title.html에서 {{Poster_list}}로 표현된 변수는 test_title에서 정의된 Poster_list 변수로 대치됨.
 >         return render(request,'data01/test_title.html',{'Poster_list':Poster_list})
 >     ``` 
-
-
+>     *  .data01.templates.data01.test_title.html
+>     ```html
+>    <html>
+>      <head>
+>    
+>      </head>
+>      <body>
+>        {% for PosterData in Poster_list %}
+>        <!-- PosterData의 name 속성을 출력 -->
+>        title = {{PosterData.name}}
+>        <br />
+>        {% endfor %}
+>      </body>
+>    </html>
+>     ``` 
 ## 3.2 template
+
 
 # 4. Static file 처리
 참고 사이트 : [django document - Managing static files (e.g. images, JavaScript, CSS)](https://docs.djangoproject.com/ko/1.11/howto/static-files/)
