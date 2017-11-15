@@ -59,8 +59,33 @@ Django는 URLconf 파이썬 모듈을 통해 URL을 설계함. 특정 URL 패턴
 
 # 3. View
 ## 3.1 views.py 
+파라미터들에 따라 데이터를 가져오며 템플릿을 로드하고 템플릿을 가져온 데이터로 렌더링함. 즉, view에 함수가 존재하고, 함수에 전달된 인자에 따라 적절한 데이터를 데이터베이스에서 가져와 html에 붙여넣어준다. 
+
+view의 기능은 크게 두가지로 나뉨.
+* [HttpResponse](https://docs.djangoproject.com/ko/1.11/ref/request-response/#httprequest-objects) 객체 반환
+* Http404 와 같은 예외를 발생시킴.
+
+> HttpResponse 개요
+> 
+> django는 시스템간의 통신에서 request 객체와 response 객체를 사용함. 
+> 
+> 페이지가 요청되면, [메타데이터](https://ko.wikipedia.org/wiki/%EB%A9%94%ED%83%80%EB%8D%B0%EC%9D%B4%ED%84%B0)를 포함하는 django는 HttpRequest 객체를 생성함. 그 후, django는 view 함수에 HttpRequest 객체를 전달한다. view 함수는 HttpResponse 객체를 반환하여 페이지를 출력한다.
+
+### 3.1.1 data01 에서의 views
+> *  .data01.urls
+>     ```python
+>     from django.shortcuts import render
+>     from data01.models import PosterData
+>     def test(request):
+>         return render(request,'data01/test.html',{})
+> 
+>     def test_title(request):
+>         Poster_list=PosterData.objects.exclude(title__exact='')
+>         return render(request,'data01/test_title.html',{'Poster_list':Poster_list})
+>     ``` 
+
 
 ## 3.2 template
 
-# 3. Static file 처리
-
+# 4. Static file 처리
+참고 사이트 : [django document - Managing static files (e.g. images, JavaScript, CSS)](https://docs.djangoproject.com/ko/1.11/howto/static-files/)
