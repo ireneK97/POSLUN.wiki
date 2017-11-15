@@ -57,7 +57,8 @@ Django는 URLconf 파이썬 모듈을 통해 URL을 설계함. 특정 URL 패턴
 >     ``` 
 >     
 
-# 3. View
+# 3. View & Template
+[참고자료](https://docs.djangoproject.com/ko/1.11/intro/tutorial03/)
 ## 3.1 views.py 
 파라미터들에 따라 데이터를 가져오며 템플릿을 로드하고 템플릿을 가져온 데이터로 렌더링함. 즉, view에 함수가 존재하고, 함수에 전달된 인자에 따라 적절한 데이터를 데이터베이스에서 가져와 html에 붙여넣어준다. 
 
@@ -110,6 +111,7 @@ view의 기능은 크게 두가지로 나뉨.
 >     ``` 
 ## 3.2 template
 django는 html 출력을 위해 template를 사용함. 
+
 
 # 4. Static file 처리
 참고 사이트 : [django document - Managing static files (e.g. images, JavaScript, CSS)](https://docs.djangoproject.com/ko/1.11/howto/static-files/)
