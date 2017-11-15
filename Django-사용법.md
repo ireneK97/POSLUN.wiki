@@ -109,7 +109,7 @@ view의 기능은 크게 두가지로 나뉨.
 >    </html>
 >     ``` 
 ## 3.2 template
-
+django는 html 출력을 위해 template를 사용함. 
 
 # 4. Static file 처리
 참고 사이트 : [django document - Managing static files (e.g. images, JavaScript, CSS)](https://docs.djangoproject.com/ko/1.11/howto/static-files/)
