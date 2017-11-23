@@ -6,5 +6,7 @@
 
 다른 이름으로 만들고 싶으면 
 >    $ git checkout -b sf origin/serverfix
+
 >    Branch sf set up to track remote branch serverfix from origin.
+
 >    Switched to a new branch 'sf'
