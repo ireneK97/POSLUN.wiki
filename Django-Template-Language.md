@@ -101,3 +101,15 @@
        {% endfor %}
      </div>
 ```
+
+## 2.4 template filter
+https://docs.djangoproject.com/ko/1.11/ref/templates/builtins/#built-in-filter-reference 
+
+## 2.5 template 상속
+https://docs.djangoproject.com/ko/1.11/ref/templates/language/#template-inheritance
+
+## 3 Automatic HTML escaping
+[XSS](https://en.wikipedia.org/wiki/Cross-site_scripting)를 방지하기 위해 django에서 기본 제공되는 기능.
+
+https://docs.djangoproject.com/ko/1.11/ref/templates/language/#automatic-html-escaping
+
