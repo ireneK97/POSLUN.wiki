@@ -48,7 +48,7 @@
      <html>
      <h1>오늘의 행사</h1>
      <div>
-      for문 시작
+       {# for문 시작 #}
        {% for pd1_time in today_list %}
        {# today_list의 인스턴스에 대해 반복.#}
        title={{pd1_time.title}}
@@ -57,7 +57,9 @@
        <br />
        <br />
        {% endfor %}
-      for문 끝
+       {# for문 끝#}
      </div>
      </html>
      ```
+
+ㄹㄹ
