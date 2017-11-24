@@ -79,9 +79,13 @@
 
 [django built-in template tags - if](https://docs.djangoproject.com/ko/1.11/ref/templates/builtins/#if) 
 
+> 아래 코드는 index.html에서 오늘의 행사를 표시하는 부분.
+> 
+> today_list에 있는 instance에 대해 for문 실행. 
+> 
+> 만약 첫번째 인스턴스인 경우, class를 carousel-item active로, 나머지는 carousel-item으로 지정함.
 
-
-     ```django
+```django
      <div class="carousel-inner" role="listbox">
        {% for pd2 in today_list %}
        {% if forloop.first %}
@@ -92,4 +96,4 @@
        <img class="d-block img-fluid" src="{{pd2.imgurl}}" alt="{{pd2.title}}">
        </div>
      </div>
-     ```
+```
