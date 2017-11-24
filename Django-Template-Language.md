@@ -38,7 +38,7 @@
      </html>
      ```
     
-만약 dictionary 타입의 변수를 보낸 경우 dot(".")으로 참조할 수 있음. dot은 1. dictionary lookup, 2. class 속성 또는 메소드 lookup, 3. 인덱스 lookup 순으로 실행됨. 
+만약 dictionary 타입의 변수를 보낸 경우 dot(".")으로 참조할 수 있음. (즉, dict1.1은 dict1[1]로 매핑된다.) dot은 1. dictionary lookup, 2. class 속성 또는 메소드 lookup, 3. 인덱스 lookup 순으로 실행됨. 
 
 ## 2.3 template tag
 * for
@@ -61,5 +61,14 @@
      </div>
      </html>
      ```
+forloop의 변수
+|변수|설명|
+|---|---|
+|forloop.counter|현재 루프 횟수(1부터 시작)|
+|forloop.counter0|현재 루프 횟수(0부터 시작)|
+|forloop.revcounter|현재 루프 횟수(역순, 1부터 시작)|
+|forloop.revcounter0|현재 루프 횟수(역순, 0부터 시작)|
+|forloop.first|첫번째 loop에서 true|
+|forloop.last|마지막 loop에서 true|
+|forloop.parentloop|이중 for문에서 상위 for문의 반복 횟수|
 
-ㄹㄹ
