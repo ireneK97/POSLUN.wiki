@@ -62,6 +62,7 @@
      </html>
      ```
 forloop의 변수
+
 |변수|설명|
 |---|---|
 |forloop.counter|현재 루프 횟수(1부터 시작)|
