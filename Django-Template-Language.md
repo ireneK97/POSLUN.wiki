@@ -1,0 +1,41 @@
+원문 : [django document - Django template language](https://docs.djangoproject.com/ko/1.11/ref/templates/language/#the-django-template-language)
+# 1. Template이란?
+참조 사이트 (template에 대한 좀 더 깊은 설명)
+* [django document - template](https://docs.djangoproject.com/ko/1.11/topics/templates/) 
+* [The Django template language: for Python programmers](https://docs.djangoproject.com/ko/1.11/ref/templates/api/)
+
+장고는 template를 이용하여 HTML을 동적으로 생성한다. template에는 HTML 출력을 위한 **static** 부분과, HTML에 삽입될 **dynamic content**가 존재한다. dynamic content에는 변수, 태그 등이 존재한다.
+
+# 2. Template Language
+## 2.1 templatetag
+|Argument|Outputs|
+|---|---|
+|블록 열기|{%|
+|블록 닫기|%}|
+|변수 열기|{{|
+|변수 닫기|}}|
+|주석 열기|{#|
+|주석 닫기|#}|
+|brace열기|{|
+|brace닫기|}|
+## 2.2 template 변수
+템플릿에서 변수는 ```{{ 변수 }}``` 와 같이 생겼다. template 엔진은 변수를 결과로 치환하여 HTML에 출력한다. 
+* index_tutorial.html
+    
+     ```django
+     <html>
+     <h1>오늘의 행사</h1>
+     <div>
+       {% for pd1_time in today_list %}
+       title={{pd1_time.title}}
+       <br />
+       where={{pd1_time.where}}
+       {# pd1_time클래스의 where 변수 값으로 치환.#}
+       <br />
+       <br />
+       {% endfor %}
+     </div>
+     </html>
+     ```
+    
+만약 dictionary 타입의 변수를 보낸 경우 dot(".")으로 참조할 수 있음. dot은 1. dictionary lookup, 2. class 속성 또는 메소드 lookup, 3. 인덱스 lookup 순으로 실행됨. 
