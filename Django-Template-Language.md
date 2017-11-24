@@ -84,6 +84,8 @@
 > today_list에 있는 instance에 대해 for문 실행. 
 > 
 > 만약 첫번째 인스턴스인 경우, class를 carousel-item active로, 나머지는 carousel-item으로 지정함.
+> 
+> 루프 번호를 출력하고 싶다면, {{forloop.counter}} 입력
 
 ```django
      <div class="carousel-inner" role="listbox">
@@ -94,6 +96,8 @@
        <div class="carousel-item">
        {% endif %}
        <img class="d-block img-fluid" src="{{pd2.imgurl}}" alt="{{pd2.title}}">
+       {# pd2의 imgurl에 담긴 주소 값을 대입. 이미지 이름은 pd2의 title에 담긴 이름 값을 대입 #}
        </div>
+       {% endfor %}
      </div>
 ```
