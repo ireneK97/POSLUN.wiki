@@ -41,7 +41,7 @@
 만약 dictionary 타입의 변수를 보낸 경우 dot(".")으로 참조할 수 있음. dot은 1. dictionary lookup, 2. class 속성 또는 메소드 lookup, 3. 인덱스 lookup 순으로 실행됨. 
 
 ## 2.3 template tag
-*for
+* for
 
 
      ```django
