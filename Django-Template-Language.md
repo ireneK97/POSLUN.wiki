@@ -111,5 +111,8 @@ https://docs.djangoproject.com/ko/1.11/ref/templates/language/#template-inherita
 ## 3 Automatic HTML escaping
 [XSS](https://en.wikipedia.org/wiki/Cross-site_scripting)를 방지하기 위해 django에서 기본 제공되는 기능.
 
+
 https://docs.djangoproject.com/ko/1.11/ref/templates/language/#automatic-html-escaping
 
+## 4 Custom template tags and filters
+https://docs.djangoproject.com/ko/1.11/howto/custom-template-tags/
