@@ -42,6 +42,7 @@
 
 ## 2.3 template tag
 *for
+
      ```django
      <html>
      <h1>오늘의 행사</h1>
