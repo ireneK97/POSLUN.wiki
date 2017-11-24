@@ -61,7 +61,9 @@
      </div>
      </html>
      ```
-forloop의 변수
+* forloop의 변수
+
+ [django built-in template tags - for](https://docs.djangoproject.com/ko/1.11/ref/templates/builtins/#for) 
 
 |변수|설명|
 |---|---|
@@ -73,3 +75,21 @@ forloop의 변수
 |forloop.last|마지막 loop에서 true|
 |forloop.parentloop|이중 for문에서 상위 for문의 반복 횟수|
 
+* if문
+
+[django built-in template tags - if](https://docs.djangoproject.com/ko/1.11/ref/templates/builtins/#if) 
+
+
+
+     ```django
+     <div class="carousel-inner" role="listbox">
+       {% for pd2 in today_list %}
+       {% if forloop.first %}
+       <div class="carousel-item active">
+       {% else %}
+       <div class="carousel-item">
+       {% endif %}
+       <img class="d-block img-fluid" src="{{pd2.imgurl}}" alt="{{pd2.title}}">
+       </div>
+     </div>
+     ```
