@@ -3,6 +3,7 @@
 참조 사이트 (template에 대한 좀 더 깊은 설명)
 * [django document - template](https://docs.djangoproject.com/ko/1.11/topics/templates/) 
 * [The Django template language: for Python programmers](https://docs.djangoproject.com/ko/1.11/ref/templates/api/)
+* [django template 고급 기능](http://greenfishblog.tistory.com/131?category=465008)
 
 장고는 template를 이용하여 HTML을 동적으로 생성한다. template에는 HTML 출력을 위한 **static** 부분과, HTML에 삽입될 **dynamic content**가 존재한다. dynamic content에는 변수, 태그 등이 존재한다.
 
