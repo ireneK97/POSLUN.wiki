@@ -26,6 +26,8 @@ django에서 각 모델은 데이터베이스의 테이블과 매핑됨.
 # 2. URL
 참고 사이트 : [django document - URL dispatcher](https://docs.djangoproject.com/ko/1.11/topics/http/urls/)
 (URL 패턴 설계 문법이 담겨있음.)
+
+URL은 파이썬의 정규표현식을 사용함([참고 사이트](https://wikidocs.net/4308))
 ## 2.1 django에서의 URL 설계
 Django는 URLconf 파이썬 모듈을 통해 URL을 설계함. 특정 URL 패턴과 파이썬 함수를 매핑해주는 모듈임. 
 
